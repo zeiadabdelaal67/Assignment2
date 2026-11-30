@@ -1,0 +1,39 @@
+
+ Lab 5 Answers
+
+(1)  ->fork()
+
+fork() calls the system to create a new process. The new process is called Child, and the current process is called Parent.
+
+- If it returns 0, it is the Child.
+- If it returns > 0, it is the Parent.
+- Otherwise, the creation failed.
+
+(2)   ->Background Process
+
+The `&` means running a new process in the background.
+
+`sleep 300 &` → Starts a process that sleeps for 300 seconds while the terminal stays free.
+
+The `jobs` command → Lists background processes.
+
+(3)   ->Stopping a Process
+
+`ps aux | grep sleep` → Displays the processes that contain the word sleep.
+
+(4) Pause and Resume
+
+`kill -STOP PID` → Pause the process.
+
+`kill -CONT PID` → Resume the process.
+
+(5) -> The Linker
+
+The Linker combines files and libraries to create an executable file.
+
+GCC links both files into one output file.
+
+(6) The Loader
+
+The Loader loads the executable file into memory and prepares it for execution.
+
